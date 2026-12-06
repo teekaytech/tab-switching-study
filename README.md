@@ -15,6 +15,8 @@ npx vite preview   # serve the build at http://localhost:4173
 npm test           # unit tests: Latin square, block plans, search, tab widths
 ```
 
+### Live Demo: https://tab-switching-study-6nar.vercel.app/
+
 ## The four techniques
 
 | Letter | Code | Participants see | What it does |
